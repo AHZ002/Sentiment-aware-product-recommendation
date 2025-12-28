@@ -135,5 +135,11 @@ The container provides a reproducible environment for running the project.
 
 ---
 
-## Author
-Abdul Hadi
+## Contact
+
+**Abdul Hadi**
+
+📧 Email: abdulhadizeeshan79@gmail.com  
+💼 LinkedIn: [linkedin.com/in/abdul-hadi-070727259](https://www.linkedin.com/in/abdul-hadi-070727259/)
+
+---
